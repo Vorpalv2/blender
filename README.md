@@ -12,4 +12,4 @@
 | `WW2/tanks/tiger_1_animated.blend` | Animated Tiger I with zero-slip circulating 192-link tracks, spinning interleaved road wheels, suspension rock, 8.8 cm KwK 36 barrel recoil, volumetric double-baffle muzzle flash, tracer, and gunsmoke |
 | `WW2/tanks/tiger_1_action.mp4` | Rendered 10s action sequence (`1280×720`, 30 fps) with synthesized WWII battlefield audio |
 | `WW2/tanks/renders/` | High-resolution (`1600×900`) Cycles studio renders |
-| `WW2/tanks/scripts/` | Blender Python generator, animation, decal, and audio scripts |
+| `WW2/tanks/linkedin_article_tiger1.md` | Technical breakdown article covering modeling, procedural shaders, track kinematics, and volumetric VFX |
